@@ -1,0 +1,56 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment Variables & Secrets
+.env
+.env.local
+*.env
+!.env.example
+
+# SQLite & Databases
+*.db
+*.sqlite
+*.sqlite3
+instance/
+backups/
+crop_recommendation.db
+
+# User Uploads & Generated Archives
+uploads/
+*.zip
+*.tmp
+
+# Node & Android Build Artifacts
+node_modules/
+mobile-android/node_modules/
+mobile-android/android/.gradle/
+mobile-android/android/app/build/
+mobile-android/android/build/
+*.apk
+*.aab
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
